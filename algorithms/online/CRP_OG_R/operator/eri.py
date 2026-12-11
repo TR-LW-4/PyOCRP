@@ -10,7 +10,6 @@ Expected reshuffle-index relocation rule.
   volume = {252},
   pages = {1031--1039},
   year = {2016},
-  note = {A container with the same priority as the blocker contributes 0.5.},
 }
 """
 

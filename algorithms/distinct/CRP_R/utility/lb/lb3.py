@@ -7,7 +7,6 @@
   volume = {9},
   pages = {710--722},
   year = {2012},
-  note = {LB3 is LB1 plus unavoidable extra moves for every stack's next container.},
 }
 """
 

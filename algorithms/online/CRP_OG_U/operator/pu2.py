@@ -10,7 +10,6 @@ PU2 unrestricted relocation rule.
   volume = {9},
   pages = {710--722},
   year = {2012},
-  note = {The safe choice follows PR4. The preparatory move uses a stack of height one.},
 }
 """
 

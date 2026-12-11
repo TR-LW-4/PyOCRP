@@ -12,7 +12,6 @@ time_limit --- 0 --- Time limit (s); 0 runs until optimality is proven
   volume = {95},
   pages = {12--31},
   year = {2018},
-  note = {The upper bound is the TM rule of the same paper (utility/operator/tm.py).},
 }
 """
 

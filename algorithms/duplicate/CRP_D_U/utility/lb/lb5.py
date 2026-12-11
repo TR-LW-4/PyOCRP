@@ -10,7 +10,6 @@ LB-TS lower bound for CRP-D-U
   volume = {304},
   pages = {494--514},
   year = {2023},
-  note = {Tier scan method (Algorithm 3), following lb_ts in the authors' code.},
 }
 """
 

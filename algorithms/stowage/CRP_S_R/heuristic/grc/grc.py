@@ -12,7 +12,6 @@ block --- 1 --- Block length that makes an earlier relocation suspicious
   volume = {31},
   pages = {702--729},
   year = {2019},
-  note = {One deterministic construction with MinW4CB and MinMax4CB, then correction of suspicious relocations.},
 }
 """
 

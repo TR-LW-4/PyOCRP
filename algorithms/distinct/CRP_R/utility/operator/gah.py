@@ -5,7 +5,6 @@
   title = {A beam search algorithm for minimizing reshuffle operations at container yards},
   booktitle = {International Conference on Logistics and Maritime Systems},
   year = {2010},
-  note = {The group assignment is GAH as used by Bacci, Mattia and Ventura, Computers & Operations Research 103 (2019) 252–264.},
 }
 """
 

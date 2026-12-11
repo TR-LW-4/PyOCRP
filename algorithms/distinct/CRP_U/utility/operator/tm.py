@@ -9,7 +9,6 @@ TM relocation rule for CRP-U
   volume = {95},
   pages = {12--31},
   year = {2018},
-  note = {The upper-bound heuristic of the paper (the PU2 variant of the authors' code). A blocker goes to the stack with the smallest minimum priority that keeps it well placed; if none exists, a well-placed top container that can move without becoming a blocker is moved first so that its stack can receive the blocker; otherwise the blocker goes to the stack with the largest minimum priority, or the second largest if that stack has one free tier left.},
 }
 """
 

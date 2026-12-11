@@ -11,7 +11,6 @@ time_limit --- 0 --- Time limit (s); 0 runs until optimality is proven
   volume = {304},
   pages = {494--514},
   year = {2023},
-  note = {Stack entries are group numbers. A repeated number is one group, and every top of the current group is retrieved. The search, LB1, LB-TS, and the JZW and SM-2 probes live under CRP_D_U/utility.},
 }
 """
 

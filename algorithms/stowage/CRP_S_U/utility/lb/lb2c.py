@@ -10,7 +10,6 @@ Counts 2-blocking containers. Valid for the unrestricted and restricted variants
   volume = {279},
   pages = {767--781},
   year = {2019},
-  note = {Section 5.1.1.},
 }
 """
 

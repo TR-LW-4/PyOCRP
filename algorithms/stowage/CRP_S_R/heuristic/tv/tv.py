@@ -10,7 +10,6 @@ Greedy heuristic for the block relocation problem with a stowage plan.
   volume = {279},
   pages = {767--781},
   year = {2019},
-  note = {Section 6.3. The constructed sequence only relocates containers above the chosen target, so it is feasible for the restricted problem and a feasible upper bound for the unrestricted problem.},
 }
 """
 

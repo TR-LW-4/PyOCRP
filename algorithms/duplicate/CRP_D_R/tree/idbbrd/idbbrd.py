@@ -11,7 +11,6 @@ time_limit --- 0 --- Time limit (s); 0 runs until optimality is proven
   volume = {13},
   pages = {181--190},
   year = {2016},
-  note = {Stack entries are group numbers. A repeated number is one group, and every top of the current group is retrieved. Only containers above a chosen current-group target may be relocated. The lower bound is LB4e and the upper bound is the greedy rule in the same paper.},
 }
 """
 

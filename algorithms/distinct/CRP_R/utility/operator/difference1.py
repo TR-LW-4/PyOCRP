@@ -7,7 +7,6 @@
   volume = {46},
   pages = {378--393},
   year = {2012},
-  note = {The destination rule is Difference1 as used by Bacci, Mattia and Ventura, Computers & Operations Research 103 (2019) 252–264.},
 }
 """
 

@@ -12,7 +12,6 @@ time_limit --- 0 --- Time limit (s); 0 runs until optimality is proven
   volume = {279},
   pages = {767--781},
   year = {2019},
-  note = {Only containers above the target container selected for the next retrieval may be relocated. The upper bound is the Section 6.3 greedy heuristic.},
 }
 """
 

@@ -10,7 +10,6 @@ Group ENAR heuristic for CRP-D-R
   volume = {33},
   pages = {940--954},
   year = {2006},
-  note = {Sections 3.2 and 3.3.2. Each stack contributes its uppermost block of the current group. Blocks above that block are relocated from the top down, and the plan with the smallest R[a] is carried out.},
 }
 """
 

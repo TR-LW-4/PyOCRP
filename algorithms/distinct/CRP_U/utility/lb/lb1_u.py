@@ -7,7 +7,6 @@
   volume = {33},
   pages = {940--954},
   year = {2006},
-  note = {Tricoire et al. (2018) call this lower bound LB1: the number of containers that sit above a container with a smaller priority.},
 }
 """
 

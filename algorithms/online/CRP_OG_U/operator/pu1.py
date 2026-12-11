@@ -10,7 +10,6 @@ PU1 unrestricted relocation rule.
   volume = {9},
   pages = {710--722},
   year = {2012},
-  note = {A preparatory move is made only from a stack of height one. The C++ condition assigns ``secondSmallest`` instead of comparing it, so taller stacks never enter that branch.},
 }
 """
 

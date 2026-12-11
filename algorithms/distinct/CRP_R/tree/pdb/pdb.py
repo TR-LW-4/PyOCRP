@@ -14,7 +14,6 @@ time_limit --- 0 --- Time limit in seconds. 0 runs until optimal.
   volume = {68},
   pages = {110--122},
   year = {2016},
-  note = {Initial upper bound: best of the PR1–PR4 probe heuristics of Zhu et al. (2012).},
 }
 """
 

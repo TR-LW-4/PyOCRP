@@ -14,7 +14,6 @@ block --- 1 --- Block length that makes an earlier relocation suspicious
   volume = {31},
   pages = {702--729},
   year = {2019},
-  note = {Each iteration builds one randomized construction. Ties in MinW4CB and MinMax4CB are broken at random; correction after each construction stays deterministic.},
 }
 """
 

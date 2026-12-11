@@ -7,7 +7,6 @@
   volume = {103},
   pages = {252--264},
   year = {2019},
-  note = {LB4 is the badly placed count plus the UBALB extra relocations.},
 }
 """
 

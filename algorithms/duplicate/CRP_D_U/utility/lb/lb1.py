@@ -10,7 +10,6 @@ LB1 for CRP-D-U
   volume = {33},
   pages = {940--954},
   year = {2006},
-  note = {Tricoire et al. (2018) call this lower bound LB1: the number of containers that sit above a container with a smaller group number. An equal group number does not block.},
 }
 """
 

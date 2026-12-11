@@ -7,7 +7,6 @@
   volume = {219},
   pages = {96--104},
   year = {2012},
-  note = {Zhu et al. (2012) call this probe heuristic PR3.},
 }
 """
 

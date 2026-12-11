@@ -10,7 +10,6 @@ MinW4CB retrieval and MinMax4CB relocation for a stowage plan.
   volume = {31},
   pages = {702--729},
   year = {2019},
-  note = {A chosen target is the highest container whose vessel tier is already due. Until that container is retrieved, only the top of its yard stack is relocated.},
 }
 """
 

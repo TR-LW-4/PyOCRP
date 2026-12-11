@@ -7,7 +7,6 @@
   volume = {9},
   pages = {710--722},
   year = {2012},
-  note = {LB2 is LB1 plus one extra move for each blocker of the current target that has no safe stack.},
 }
 """
 

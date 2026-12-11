@@ -14,7 +14,6 @@ time_limit --- 0 --- Time limit (s); 0 runs until optimality is proven
   volume = {89},
   pages = {127--139},
   year = {2018},
-  note = {The initial upper bound is the rake search of the same paper, imported from metaheuristic/rake/search.py.},
 }
 """
 

@@ -7,7 +7,6 @@
   volume = {75},
   pages = {79--86},
   year = {2014},
-  note = {The destination rule is the ChainF variant used by Bacci, Mattia and Ventura, Computers & Operations Research 103 (2019) 252–264.},
 }
 """
 

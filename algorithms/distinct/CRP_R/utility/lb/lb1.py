@@ -7,7 +7,6 @@
   volume = {33},
   pages = {940--954},
   year = {2006},
-  note = {Zhu et al. (2012) call this lower bound LB1.},
 }
 """
 

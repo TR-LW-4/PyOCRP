@@ -8,7 +8,6 @@ JZW relocation rule for CRP-Us
   volume = {240},
   pages = {837--847},
   year = {2015},
-  note = {One relocation of the JZW evaluation rule, as used by Jin and Tanaka (2023).},
 }
 """
 

@@ -11,7 +11,6 @@ time_limit --- 0 --- Time limit (s); 0 runs until optimality is proven
   volume = {304},
   pages = {494--514},
   year = {2023},
-  note = {The lower bound is LB-TS (utility/lb/lb5_u.py); the upper bounds are the JZW and SM-2 rules (utility/operator/jzw.py and utility/operator/sm2.py).},
 }
 """
 

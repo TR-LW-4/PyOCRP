@@ -22,7 +22,6 @@ boltzmann --- 1 --- Scale of the Metropolis test
   volume = {191},
   pages = {107434},
   year = {2026},
-  note = {The search is the paper's GRASP without rolled containers: randomized echelon construction, then correction of poor relocations and poor targets. Deadlock is used only when a drop-off stack is chosen. The paper states the iteration counts and illustrates the poor-move thresholds; it does not state the Metropolis constants.},
 }
 """
 

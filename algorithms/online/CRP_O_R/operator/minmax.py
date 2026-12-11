@@ -10,7 +10,6 @@ MinMax relocation rule.
   volume = {9},
   pages = {710--722},
   year = {2012},
-  note = {The C++ implementation used here is the PR2-style MinMax: an empty stack replaces any safe stack, and the last empty stack is kept.},
 }
 """
 

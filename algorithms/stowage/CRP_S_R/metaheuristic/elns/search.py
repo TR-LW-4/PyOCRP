@@ -9,7 +9,6 @@ Randomized echelon construction and poor-move neighborhood search.
   volume = {191},
   pages = {107434},
   year = {2026},
-  note = {Section 5, setting B. Rolled containers are absent. A due container on top of a yard stack is retrieved before the next relocation, so the relocation list replays.},
 }
 """
 

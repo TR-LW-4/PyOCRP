@@ -9,7 +9,6 @@ LB-PS lower bound for CRP-U
   volume = {304},
   pages = {494--514},
   year = {2023},
-  note = {Priority scan method (Algorithm 4).},
 }
 """
 

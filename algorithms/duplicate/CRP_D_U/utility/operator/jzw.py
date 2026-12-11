@@ -10,7 +10,6 @@ A repeated stack number is one group. Ties keep the lowest stack index.
   volume = {240},
   pages = {837--847},
   year = {2015},
-  note = {One relocation of the JZW evaluation rule, as used by Jin and Tanaka (2023).},
 }
 """
 

@@ -9,7 +9,6 @@ Restricted relocation sequence for the group ENAR heuristic.
   volume = {33},
   pages = {940--954},
   year = {2006},
-  note = {Sections 3.2 and 3.3.2.},
 }
 """
 

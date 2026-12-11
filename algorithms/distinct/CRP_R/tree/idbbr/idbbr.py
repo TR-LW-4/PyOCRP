@@ -11,7 +11,6 @@ time_limit --- 0 --- Time limit (s); 0 runs until optimality is proven
   volume = {13},
   pages = {181--190},
   year = {2016},
-  note = {Only containers above the current target may be relocated. The lower bound is LB4 and the upper bound is the greedy rule in the same paper.},
 }
 """
 

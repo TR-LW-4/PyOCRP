@@ -8,7 +8,6 @@ Expected MinMax relocation rule.
   title = {Optimization models and methods for storage yard operations in maritime container terminals},
   type = {Ph.D. thesis},
   year = {2018},
-  note = {Tied stacks are broken by the lowest height. When the best minimum label equals the blocker, the stack containing fewer copies of that label is kept.},
 }
 """
 

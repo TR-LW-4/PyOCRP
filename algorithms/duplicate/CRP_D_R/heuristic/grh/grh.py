@@ -11,7 +11,6 @@ rule --- h1 --- Relocation rule --- h1, h2, h3, h4, h5
   volume = {127},
   pages = {366--382},
   year = {2019},
-  note = {The chosen rule relocates containers above the current group.},
 }
 """
 
