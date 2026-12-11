@@ -4,17 +4,16 @@ PyOCRP is an open-source platform for optimizing container relocation problems.
 
 ## Description
 
-The platform includes these problem families:
+The platform includes these problem classes:
 
 | Code | Setting |
 | --- | --- |
-| CRP-R | Distinct priorities, only containers above the current target may be relocated |
-| CRP-U | Distinct priorities, any container on top of a stack may be relocated |
-| CRP-D-R | Duplicate groups, restricted relocations |
-| CRP-D-U | Duplicate groups, unrestricted relocations |
-| CRP-O-R, CRP-O-U | Online arrival, distinct priorities |
-| CRP-OG-R, CRP-OG-U | Online arrival, duplicate groups |
-| CRP-Stow-R, CRP-Stow-U | A stowage plan fixes the vessel slot of each container |
+| CRP-R | Distinct order, restricted relocations |
+| CRP-U | Distinct order, unrestricted relocations |
+| CRP-D-R | Duplicate order, restricted relocations |
+| CRP-D-U | Duplicate order, unrestricted relocations |
+| CRP-Stow-R | Stowage order, restricted relocations |
+| CRP-Stow-U | Stowage order, unrestricted relocations |
 
 ## Installation
 
