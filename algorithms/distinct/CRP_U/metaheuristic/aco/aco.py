@@ -1,0 +1,95 @@
+"""
+Ant colony search for CRP-U
+<2019> <metaheuristic> <unrestricted> <single-bay> <CRP-U>
+n_iterations --- 1000 --- Colony iterations per layout
+n_ants --- 10 --- Ants per iteration
+q0 --- 0.9 --- Exploitation rate
+rho --- 0.1 --- Global update rate
+phi --- 0.9 --- Local evaporation
+max_moves --- 10 --- MaxMoves (pheromone depth)
+max_const_iter --- 100 --- Stagnation threshold (MaxConst) before reinitialising the pheromone
+variant --- C --- C (ACO-C, built on Gre-C) or N (ACO-N, built on Gre-N)
+seed --- 0 --- Random seed
+
+------------------------------- Reference --------------------------------
+@article{jovanovic2019efficient,
+  author = {Jovanović, R. and Tuba, M. and Voß, S.},
+  title = {An efficient ant colony optimization algorithm for the blocks relocation problem},
+  journal = {European Journal of Operational Research},
+  volume = {274},
+  pages = {78--90},
+  year = {2019},
+}
+"""
+
+import numpy as np
+
+from algorithms.ALGORITHM import Algorithm
+from algorithms.distinct.CRP_U.utility.lb.lb1_u import lb1_u
+from algorithms.distinct.CRP_U.utility.operator import grec, gren
+
+from .ant import build_solution
+from .greedy import greedy
+from .pheromone import global_update, initial, local_update, reinitialise
+
+
+class ACOU(Algorithm):
+
+    def main(self):
+        n_iters = self.parameter("n_iterations", 1000, int)
+        n_ants = self.parameter("n_ants", 10, int)
+        q0 = self.parameter("q0", 0.9, float)
+        rho = self.parameter("rho", 0.1, float)
+        phi = self.parameter("phi", 0.9, float)
+        max_moves = self.parameter("max_moves", 10, int)
+        max_const = self.parameter("max_const_iter", 100, int)
+        extended = self.parameter("variant", "C", str).upper() == "C"
+        rng = np.random.default_rng(self.parameter("seed", 0, int))
+
+        stacks = [list(stack) for stack in self.problem.stacks]
+        n_total = self.problem.num_containers
+        max_tiers = self.problem.max_tiers
+        n_stacks = len(stacks)
+        lower_bound = float(lb1_u(stacks, max_tiers))
+
+        choose = grec.choose_move if extended else gren.choose_move
+        best = greedy(stacks, max_tiers, n_total, max_moves, choose)
+        best_cost = float(len(best))
+        pheromone, tau_min = initial(best_cost, lower_bound, n_total, n_stacks, max_moves)
+        idle = 0
+
+        for _ in range(n_iters):
+            improved = False
+            for _ in range(n_ants):
+                solution, valid = build_solution(stacks, max_tiers, pheromone, q0, max_moves, best_cost,
+                                                 extended, rng)
+                local_update(pheromone, solution, phi, tau_min)
+                if valid and len(solution) < best_cost:
+                    best = solution
+                    best_cost = float(len(solution))
+                    improved = True
+                    idle = 0
+            if not improved:
+                idle += 1
+            if idle >= max_const:
+                reinitialise(pheromone, best_cost, lower_bound, n_stacks)
+                idle = 0
+            tau_min = global_update(pheromone, best, best_cost, lower_bound, rho, n_stacks)
+        return self.problem.replay(_decode(best, stacks, n_total))
+
+
+def _decode(solution, stacks, n_total):
+    where = {container: index for index, stack in enumerate(stacks) for container in stack}
+    by_target = {}
+    for container, destination_label, _, target in solution:
+        by_target.setdefault(target, []).append((container, destination_label))
+
+    relocations = []
+    for target in range(1, n_total + 1):
+        for container, destination_label in by_target.get(target, []):
+            source = where[container]
+            destination = (where[destination_label] if destination_label <= n_total
+                           else destination_label - n_total - 1)
+            relocations.append((source, destination))
+            where[container] = destination
+    return relocations

@@ -1,0 +1,43 @@
+"""
+Compound-move tree search for CRP-U
+<2012> <metaheuristic> <unrestricted> <single-bay> <CRP-U>
+time_limit --- 60 --- Search time limit (s)
+n_succ --- 10 --- nSucc: compound moves expanded per node
+cm_stop --- 150 --- cmStopThreshold: limits the length of a compound move
+max_flg_bb --- 3 --- maxFlg_bb: FLG_BB relocations offered per step
+max_gg --- 2 --- maxGg: GG relocations offered per step
+
+------------------------------- Reference --------------------------------
+@article{forster2012tree,
+  author = {Forster, F. and Bortfeldt, A.},
+  title = {A tree search procedure for the container relocation problem},
+  journal = {Computers & Operations Research},
+  volume = {39},
+  pages = {299--309},
+  year = {2012},
+}
+"""
+
+import sys
+
+from algorithms.ALGORITHM import Algorithm
+
+from .greedy import greedy
+from .search import Search
+
+
+class CMTS(Algorithm):
+
+    def main(self):
+        time_limit = self.parameter("time_limit", 60.0, float)
+        n_succ = self.parameter("n_succ", 10, int)
+        cm_stop = self.parameter("cm_stop", 150, int)
+        max_flg_bb = self.parameter("max_flg_bb", 3, int)
+        max_gg = self.parameter("max_gg", 2, int)
+        stacks = [list(stack) for stack in self.problem.stacks]
+        max_tiers = self.problem.max_tiers
+        # Recursion depth grows with the number of moves in a solution.
+        sys.setrecursionlimit(max(sys.getrecursionlimit(), 20000))
+        search = Search(max_tiers, time_limit, n_succ, cm_stop, max_flg_bb, max_gg)
+        best = search.run(stacks, greedy(stacks, max_tiers))
+        return self.problem.replay([(s, d) for s, d in best if d is not None])

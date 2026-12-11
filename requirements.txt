@@ -1,0 +1,12 @@
+# CRP Platform dependencies
+
+# Core
+numpy>=1.24
+gymnasium>=0.29
+
+# Web workbench
+fastapi>=0.140
+uvicorn[standard]>=0.46
+
+# Utilities
+pandas>=2.0     # for result aggregation / comparison tables
